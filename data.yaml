@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../val/images
+test: ../test/images
+
+nc: 2
+names: ['car', 'motor']
+
+roboflow:
+  workspace: mdung
+  project: vehicle-detection-joi4t
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mdung/vehicle-detection-joi4t/dataset/2

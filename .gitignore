@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Outputs / models (nếu không muốn đẩy file nặng)
+runs/
+models/
+*.h5
+*.pt
+
+# Khác
+.DS_Store
